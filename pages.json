@@ -143,6 +143,17 @@
     "source": "repo"
   },
   {
+    "name": "today",
+    "description": "Deployed from C:\\Users\\ll\\Desktop\\03_分类归档\\GitHub_nomean666\\today via deploy.ps1",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "updated_at": "2026-12-01T10:08:04Z",
+    "repo": "https://github.com/Nomean2026/today",
+    "pages": "https://nomean2026.github.io/today/",
+    "project_json": "https://nomean2026.github.io/today/project.json",
+    "source": "repo"
+  },
+  {
     "name": "xaingqi",
     "description": "",
     "language": "",
